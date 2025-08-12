@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+}
+header {
+    background-image: url(hhhhh.jpeg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+a {
+    text-decoration: none;
+    color: aliceblue;
+}
+nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 1.5rem;
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul li {
+    margin: 0 1rem;
+}
+header .mark {
+    background-color: rgb(3, 40, 249);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+header .content {
+    margin: 10rem;
+    width: 62rem;
+}
+footer {
+    background-color: cornflowerblue;
+    padding: 1rem;
+}
+footer ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+footer ul li {
+    margin: 0 1rem;
+}
